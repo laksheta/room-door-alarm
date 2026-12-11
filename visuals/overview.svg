@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="383" viewBox="0 0 900 383" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Room Door Alarm — Mounting and alarm states</title><desc id="desc">Mount the wired sensor on the frame and the magnet on the door.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#a33e28"/></marker></defs>
+<rect x="1" y="1" width="898" height="381" rx="16" fill="#fff" stroke="#b7c9d5"/>
+<rect x="1" y="1" width="898" height="7" rx="3" fill="#a33e28"/>
+<text x="28" y="44" fill="#16283a" font-size="26" font-weight="700">Mounting and alarm states</text>
+<text x="28" y="69" fill="#42596d" font-size="15">Mount the wired sensor on the frame and the magnet on the door.</text>
+<rect x="36" y="101" width="388" height="235" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
+<rect x="90" y="111" width="219" height="195" rx="2" fill="#e1ebf0" stroke="#16283a" stroke-width="1.6"/>
+<polyline points="310,113 310,309" fill="none" stroke="#16283a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="291" y="168" width="16" height="66" rx="3" fill="#b3442b" stroke="#b3442b" stroke-width="1.6"/>
+<rect x="312" y="168" width="16" height="66" rx="3" fill="#f2bf73" stroke="#975100" stroke-width="1.6"/>
+<polyline points="320,167 320,139 360,139 360,173" fill="none" stroke="#16283a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="341" y="173" width="63" height="43" rx="4" fill="white" stroke="#16283a" stroke-width="1.6"/>
+<text x="372" y="199" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">BZ1</text>
+<text x="107" y="145" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Moving door</text>
+<text x="55" y="326" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">Magnet</text>
+<polyline points="112,322 212,322 289,236" fill="none" stroke="#42596d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="323" y="275" font-size="14" fill="#42596d" text-anchor="start" font-weight="500">Reed</text>
+<polyline points="343,260 326,234" fill="none" stroke="#42596d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="461" y="124" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Switch</text>
+<text x="597" y="124" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Door</text>
+<text x="750" y="124" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Buzzer</text>
+<rect x="443" y="148" width="422" height="44" rx="6" fill="#eff5f8" stroke="none" stroke-width="1.6"/>
+<text x="461" y="176" font-size="16" fill="#16283a" text-anchor="start" font-weight="500">Disarmed</text>
+<text x="597" y="176" font-size="16" fill="#16283a" text-anchor="start" font-weight="500">Either</text>
+<text x="750" y="176" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Silent</text>
+<rect x="443" y="205" width="422" height="44" rx="6" fill="#eff5f8" stroke="none" stroke-width="1.6"/>
+<text x="461" y="233" font-size="16" fill="#16283a" text-anchor="start" font-weight="500">Armed</text>
+<text x="597" y="233" font-size="16" fill="#16283a" text-anchor="start" font-weight="500">Closed</text>
+<text x="750" y="233" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Silent</text>
+<rect x="443" y="262" width="422" height="44" rx="6" fill="#fff1eb" stroke="none" stroke-width="1.6"/>
+<text x="461" y="290" font-size="16" fill="#16283a" text-anchor="start" font-weight="500">Armed</text>
+<text x="597" y="290" font-size="16" fill="#16283a" text-anchor="start" font-weight="500">Open</text>
+<text x="750" y="290" font-size="16" fill="#16283a" text-anchor="start" font-weight="700">Sounds</text>
+</svg>
