@@ -30,7 +30,7 @@
 <rect x="612" y="148" width="156" height="52" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
 <text x="690" y="171" font-size="16" fill="#16283a" text-anchor="middle" font-weight="700">BZ1 · Active piezo</text>
 <text x="680" y="194" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">−</text>
-<text x="679" y="166" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">+</text>
+<text x="681" y="146" font-size="14" fill="#42596d" text-anchor="end" font-weight="500">+</text>
 <polyline points="690,200 690,215 736,215 736,229" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
 <rect x="565" y="229" width="234" height="71" rx="8" fill="#f6f9fc" stroke="#b7c9d5" stroke-width="1.6"/>
 <polyline points="565,224 552,224 552,266 565,266" fill="none" stroke="#16283a" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
