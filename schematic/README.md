@@ -6,6 +6,8 @@ A 47 kΩ pull-up turns the AO3400A on when the reed contact opens. With the door
 
 [![Open full-size wiring schematic](wiring.svg)](wiring.svg)
 
+[Run the LTspice model or view its screenshot](ltspice/README.md)
+
 ## Connections
 
 | From | To | Notes |

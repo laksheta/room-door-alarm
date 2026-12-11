@@ -8,6 +8,7 @@ A battery-powered door alarm that sounds a buzzer when the armed door opens. A m
 
 ## Project files
 
+- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
 - [Bill of materials](bom/README.md) with quantities, prices and purchase links
 - [Wiring schematic](schematic/README.md) with pin connections and checks
 - [Visual overview](visuals/README.md) with its full-size drawing
