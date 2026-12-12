@@ -1,17 +1,15 @@
 # Room Door Alarm
 
-A battery-powered door alarm that sounds a buzzer when the armed door opens. A magnetic contact senses the door position and a toggle switch arms the circuit.
+A battery-powered door alarm that sounds a buzzer when the armed door opens. A magnetic contact senses the door position and a toggle switch arms the circuit. Parts for the base build cost about **Rp54.000–101.000** before shipping and tools.
 
-![Project overview](visuals/overview.svg)
-
-**Parts budget** Rp54.000–101.000 for the base build, before shipping and tools. See the BOM for price sources.
+[![Battery-powered door alarm with a magnetic door contact, an arm switch, and a buzzer](visuals/overview.svg)](visuals/README.md)
 
 ## Project files
 
-- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
-- [Bill of materials](bom/README.md) with quantities, prices and purchase links
-- [Wiring schematic](schematic/README.md) with pin connections and checks
-- [Visual overview](visuals/README.md) with its full-size drawing
+- [Visual overview](visuals/README.md) of the door contact and alarm circuit
+- [Bill of materials](bom/README.md) with quantities, prices, and purchase links
+- [Wiring schematic](schematic/README.md) for the magnetic contact, arm switch, and buzzer
+- [LTspice simulation](schematic/ltspice/README.md) of the buzzer driver, with a screenshot and reference measurements
 
 ## First build
 
