@@ -15,3 +15,8 @@ The buzzer driver is modeled in LTspice. Hardware checks cover contact alignment
 - [LTspice buzzer driver model](schematic/ltspice/README.md)
 - [Build and test plan](tests/README.md)
 - [Bill of materials](bom/README.md)
+
+---
+
+**Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
+**Generated with** AI: Codex (OpenAI)
