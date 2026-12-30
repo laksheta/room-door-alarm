@@ -19,4 +19,4 @@ The buzzer driver is modeled in LTspice. Hardware checks cover contact alignment
 ---
 
 **Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
-**Generated with** AI: Codex (OpenAI)
+**Generated with** AI: Codex (OpenAI), Gemini (Google)
